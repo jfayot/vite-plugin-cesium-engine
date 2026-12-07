@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@cesium/core':
         specifier: ^0.1.1
-        version: 0.1.1
+        version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
         version: 26.5.0
@@ -76,7 +76,7 @@ importers:
     dependencies:
       '@cesium/core':
         specifier: ^0.1.1
-        version: 0.1.1
+        version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
         version: 26.5.0
@@ -113,7 +113,7 @@ importers:
     dependencies:
       '@cesium/core':
         specifier: ^0.1.1
-        version: 0.1.1
+        version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
         version: 26.5.0
@@ -141,7 +141,7 @@ importers:
     dependencies:
       '@cesium/core':
         specifier: ^0.1.1
-        version: 0.1.1
+        version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
         version: 26.5.0
@@ -163,7 +163,7 @@ importers:
     dependencies:
       '@cesium/core':
         specifier: ^0.1.1
-        version: 0.1.1
+        version: 0.1.3
       '@cesium/engine':
         specifier: 26.5.0
         version: 26.5.0
@@ -185,7 +185,7 @@ importers:
     dependencies:
       '@cesium/core':
         specifier: ^0.1.1
-        version: 0.1.1
+        version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
         version: 26.5.0
@@ -241,8 +241,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@cesium/core@0.1.1':
-    resolution: {integrity: sha512-2twC6bAYWdrJ4YVS2UPCpgkE7EZWHl+GVuh5n9IT6gVL9W9OYPas29Vh+wrUVI/9Hs8TeiNtis+Du2U9b+ce6A==}
+  '@cesium/core@0.1.3':
+    resolution: {integrity: sha512-CyOJgqArKz0dWgnzgWs61IZB1rwVVHo/ygSgFJl5JQrXP5axm4xeAsSCRVvDK0a7CCCUQc4T6mZPCqhsPBkOgA==}
     engines: {node: '>=22.17.0'}
 
   '@cesium/engine@26.2.0':
@@ -2097,7 +2097,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cesium/core@0.1.1':
+  '@cesium/core@0.1.3':
     dependencies:
       earcut: 3.0.2
       mersenne-twister: 1.1.0
@@ -2129,7 +2129,7 @@ snapshots:
 
   '@cesium/engine@26.5.0':
     dependencies:
-      '@cesium/core': 0.1.1
+      '@cesium/core': 0.1.3
       '@cesium/gltf': 0.1.1
       '@cesium/wasm-splats': 0.1.0-alpha.2
       '@spz-loader/core': 0.3.1
@@ -2154,7 +2154,7 @@ snapshots:
 
   '@cesium/gltf@0.1.1':
     dependencies:
-      '@cesium/core': 0.1.1
+      '@cesium/core': 0.1.3
 
   '@cesium/wasm-splats@0.1.0-alpha.2': {}
 
