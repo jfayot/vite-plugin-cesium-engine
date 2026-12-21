@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@cesium/core": "^0.1.1",
-    "@cesium/engine": "26.5.0"
+    "@cesium/engine": "26.7.0"
   },
   "devDependencies": {
     "rimraf": "^6.1.4",

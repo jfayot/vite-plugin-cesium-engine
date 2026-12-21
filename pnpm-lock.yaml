@@ -13,7 +13,7 @@ importers:
         version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
-        version: 26.5.0
+        version: 26.7.0
       '@changesets/changelog-github':
         specifier: ^2.0.1
         version: 2.0.1
@@ -79,7 +79,7 @@ importers:
         version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
-        version: 26.5.0
+        version: 26.7.0
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -116,7 +116,7 @@ importers:
         version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
-        version: 26.5.0
+        version: 26.7.0
       svelte:
         specifier: ^5.59.2
         version: 5.60.2(@typescript-eslint/types@8.75.0)
@@ -144,7 +144,7 @@ importers:
         version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
-        version: 26.5.0
+        version: 26.7.0
     devDependencies:
       rimraf:
         specifier: ^6.1.4
@@ -165,8 +165,8 @@ importers:
         specifier: ^0.1.1
         version: 0.1.3
       '@cesium/engine':
-        specifier: 26.5.0
-        version: 26.5.0
+        specifier: 26.7.0
+        version: 26.7.0
     devDependencies:
       rimraf:
         specifier: ^6.1.4
@@ -188,7 +188,7 @@ importers:
         version: 0.1.3
       '@cesium/engine':
         specifier: ^26.5.0
-        version: 26.5.0
+        version: 26.7.0
       vue:
         specifier: ^3.5.46
         version: 3.5.46(@typescript/typescript6@6.0.2)
@@ -249,12 +249,12 @@ packages:
     resolution: {integrity: sha512-BsfHZpg6LvlUSaTfvzfEzo9JQd9+PtMbzoylwls+aRj6bnqGNTF5F2sMC1eja5L3wg725NyiWQ8s84sIM9Dr6g==}
     engines: {node: '>=22.0.0'}
 
-  '@cesium/engine@26.5.0':
-    resolution: {integrity: sha512-vpMuIOQ7QXNVrVTCCPWQ9y0zyfR+lhKLUOWt8XRCrDibtsASVpXGRFKQEdONf2D2EznIAQZ09sGOC8LwhvOeIQ==}
+  '@cesium/engine@26.7.0':
+    resolution: {integrity: sha512-oQqDKHdjcIJElVP53Caz6PSDIt4+Npj1BA/aKI2GDT9CUDy8a3V6xuLlkWKQe80gdp7TLAwcLaKjcYge+RR8rQ==}
     engines: {node: '>=22.17.0'}
 
-  '@cesium/gltf@0.1.1':
-    resolution: {integrity: sha512-tACM+dBXm+hXU4iyMynEK11ymce6GqUaB8TjF7jbtqBfxVYh45C2zBjNnv3ElpwhlwjLjwbc25zKZrO8oGYegw==}
+  '@cesium/gltf@0.2.1':
+    resolution: {integrity: sha512-canqJAP3gSfOFFNEp3jQ7cETeJmmJO5GTOOBuiShb+T0OfIDrwq8YlHpt8WQwVEjyCUTKju3QuJ4tMunbtvyOA==}
     engines: {node: '>=22.17.0'}
 
   '@cesium/wasm-splats@0.1.0-alpha.2':
@@ -1157,6 +1157,9 @@ packages:
 
   draco3d@1.5.7:
     resolution: {integrity: sha512-m6WCKt/erDXcw+70IJXnG7M3awwQPAsZvJGX5zY7beBqpELw6RDGkYVU0W43AFxye4pDZ5i2Lbyc/NNGqwjUVQ==}
+
+  draco3d@1.5.9:
+    resolution: {integrity: sha512-MqC0eAfW5gPATGY3GABIyFWpHwdDGAyewTdek5R/e+mhI9ZDUMKb2mTDkTMUW0+Vm7an+ThEMUop3+svS72Uug==}
 
   earcut@3.0.2:
     resolution: {integrity: sha512-X7hshQbLyMJ/3RPhyObLARM2sNxxmRALLKx1+NVFFnQ9gKzmCrxm9+uLIAdBcvc8FNLpctqlQ2V6AE92Ol9UDQ==}
@@ -2127,10 +2130,10 @@ snapshots:
       topojson-client: 3.1.0
       urijs: 1.19.11
 
-  '@cesium/engine@26.5.0':
+  '@cesium/engine@26.7.0':
     dependencies:
       '@cesium/core': 0.1.3
-      '@cesium/gltf': 0.1.1
+      '@cesium/gltf': 0.2.1
       '@cesium/wasm-splats': 0.1.0-alpha.2
       '@spz-loader/core': 0.3.1
       '@tweenjs/tween.js': 25.0.0
@@ -2138,7 +2141,7 @@ snapshots:
       autolinker: 4.1.5
       bitmap-sdf: 1.0.4
       dompurify: 3.5.0
-      draco3d: 1.5.7
+      draco3d: 1.5.9
       grapheme-splitter: 1.0.4
       jsep: 1.6.0
       kdbush: 4.1.0
@@ -2152,7 +2155,7 @@ snapshots:
       topojson-client: 3.1.0
       urijs: 1.19.11
 
-  '@cesium/gltf@0.1.1':
+  '@cesium/gltf@0.2.1':
     dependencies:
       '@cesium/core': 0.1.3
 
@@ -3031,6 +3034,8 @@ snapshots:
       '@types/trusted-types': 2.0.7
 
   draco3d@1.5.7: {}
+
+  draco3d@1.5.9: {}
 
   earcut@3.0.2: {}
 
